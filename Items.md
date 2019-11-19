@@ -1,0 +1,37 @@
+Items are objects that the player can hold in their inventory.
+
+## Subtypes
+
+These subtypes have their own specific syntax. Click over to their page for that information.
+
+* [[Food]]
+
+## Syntax
+
+All fields are required unless noted.
+
+```
+{
+  "type": "item",
+  "name": String,
+  "creativeTab": enum,
+  "events": Reactor[],
+  "durability": int
+}
+```
+
+* type: "item"
+    * Type must be set to "item" for the entry to describe an item.
+* name: String
+    * This will be the registry name of the item.
+    * It will automatically be registered with the prefix `jsonifycraft:`.
+* creativeTab: enum
+    * _Optional_ - Defaults to `MISC`.
+    * The creative tab this item will be registered to.
+    * For a list of acceptable values, see [[Creative Tabs]].
+* events: Reactor[]
+    * _Optional_ - Defaults to not having a reactor.
+    * For more information, see [[Reactors]].
+* durability: int
+    * _Optional_ - Defaults to not having a durability value.
+    * The amount of damage this item can take before breaking.
