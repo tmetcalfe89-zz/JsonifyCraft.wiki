@@ -1,7 +1,3 @@
-Growing blocks are objects that are placed in the world and have stages.
-
-* [[Growing Blocks]]
-
 ## Syntax
 
 All fields are required unless noted.
