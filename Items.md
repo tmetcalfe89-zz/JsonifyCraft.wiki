@@ -28,7 +28,7 @@ All fields are required unless noted.
 * creativeTab: enum
     * _Optional_ - Defaults to `MISC`.
     * The creative tab this item will be registered to.
-    * For a list of acceptable values, see [[Creative Tabs]].
+    * For a list of valid vanilla values, see [[Creative Tabs]].
 * events: Reactor[]
     * _Optional_ - Defaults to not having a reactor.
     * For more information, see [[Reactors]].
