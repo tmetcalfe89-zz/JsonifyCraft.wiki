@@ -17,7 +17,8 @@ All fields are required unless noted.
   "name": String,
   "creativeTab": enum,
   "events": Reactor[],
-  "durability": int
+  "durability": int,
+  "stacksize": int
 }
 ```
 
@@ -26,7 +27,7 @@ All fields are required unless noted.
 * flags: String
     * _Optional_ - Defaults to no flags.
     * A list of characteristics for this block.
-    * For valid values, see [[Flags]].
+    * For valid values, see the Flags section below.
 * name: String
     * This will be the registry name of the item.
     * It will automatically be registered with the prefix `jsonifycraft:`.
@@ -40,3 +41,6 @@ All fields are required unless noted.
 * durability: int
     * _Optional_ - Defaults to not having a durability value.
     * The amount of damage this item can take before breaking.
+* stacksize: int
+    * _Optional_ - Defaults to `64`.
+    * The max number of this item in an item stack.
