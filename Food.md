@@ -40,7 +40,7 @@ All fields are required unless noted.
 * effect: Effect
     * _Optional_ - Defaults to not having an effect.
     * The effect that the player will receive when eating this food.
-    * For more information, see [[Effect]].
+    * For more information, see [[Effects]].
 * effectChance: float
     * _Optional_ - Defaults to `1`.
     * The chance for the 
