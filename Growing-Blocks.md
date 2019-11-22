@@ -29,7 +29,7 @@ All fields are required unless noted.
 * flags: String
     * _Optional_ - Defaults to no flags.
     * A list of characteristics for this block.
-    * For valid values, see [[Flags]].
+    * For valid values, see the Flags section below.
 * name: String
     * This will be the registry name of the block.
     * It will automatically be registered with the prefix `jsonifycraft:`.
@@ -42,7 +42,7 @@ All fields are required unless noted.
     * For more information, see [[Reactors]].
 * material: enum
     * _Optional_ - Defaults to `GROUND`.
-    * For a list of valid vanilla values, see [[Materials]].
+    * For a list of valid vanilla values, see [[Block Materials]].
     * For more information on materials, see [[the vanilla wiki page|https://minecraft.gamepedia.com/Materials]].
 * hardness: float
     * _Optional_ - Defaults to `0`.
