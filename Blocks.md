@@ -85,7 +85,7 @@ All fields are required unless noted.
 * drop: String
     * _Optional_ - Defaults to dropping its associated block item.
     * The item dropped when this block is broken.
-    * For more information on block/item notation, see [[Block/Item Notation]].
+    * For more information on block/item notation, see [[Block and Item Notation]].
 * soils: String[]
     * _Optional_ - Defaults to no soils required.
     * The blocks that must be below this block in order for it to stay in the world.
