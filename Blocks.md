@@ -49,7 +49,7 @@ All fields are required unless noted.
     * For more information, see [[Reactors]].
 * material: enum
     * _Optional_ - Defaults to `GROUND`.
-    * For a list of valid vanilla values, see [[Materials]].
+    * For a list of valid vanilla values, see [[Block Materials]].
     * For more information on materials, see [[the vanilla wiki page|https://minecraft.gamepedia.com/Materials]].
 * hardness: float
     * _Optional_ - Defaults to `0`.
