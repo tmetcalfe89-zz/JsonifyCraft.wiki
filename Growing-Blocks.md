@@ -88,3 +88,37 @@ All fields are required unless noted.
     * _Optional_ - Defaults to `15`.
     * The maximum number of stages this block has.
     * The maximum possible number of stages is 15.
+
+## Flags
+
+* itemless
+
+    By default, every block has an associated block item that is used to place the block in the world. This flag disables the creation of that block item.
+
+* falls
+
+    This flag enables gravity on the block. When a block is not directly underneath this one, it will fall until it lands on top of another block, similarly to vanilla sand or gravel.
+
+* transparent
+
+    By default, blocks are completely opaque; that is to say that they have no transparency and any transparency in their texture is filled with black. This flag prevents that and keeps the transparency in the texture, similarly to vanilla crops or glass.
+
+* ghost
+
+    By default, blocks prevent player movement into them. This flag disables that, allowing players to move through the block, similarly to vanilla crops or tall grass.
+
+* beaconbase
+
+   Beacons require certain blocks below them in order to be powered. This flag indicates that this block is an acceptable block for such a beacon base.
+
+* partial
+
+   By default, blocks are assumed to cover the full surface area of all 6 of their sides. This flag indicates that this is not true, so that when this block is rendered, the blocks around it are drawn, similarly to vanilla slabs and glass. If you are having xray issues with a block, this is the most likely solution.
+
+* unbreakable
+
+   This flag prevents this block from being broken after it is placed, similarly to vanilla bedrock.
+
+* bonemeal
+
+   This flag enables the ability for bonemeal to grow this block.
