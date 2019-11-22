@@ -20,4 +20,4 @@ All fields are required unless noted.
     * For a list of valid values, see [[Events]].
 * reactions: Reaction[]
     * This stores information about the reactions to the event.
-    * For more information, see [[Reaction]].
+    * For more information, see [[Reactions]].
