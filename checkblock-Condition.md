@@ -13,7 +13,7 @@ A `checkblock` condition checks that a block at a target position can grow. It d
 }
 ```
 
-* type: `and`
+* type: `cangrow`
     * Type must be set to "cangrow" for the entry to describe a cangrow condition.
 * pos_x: String
     * _Optional_ - Defaults to the event block x.
