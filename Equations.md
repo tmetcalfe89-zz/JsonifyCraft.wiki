@@ -32,4 +32,4 @@ Let's say I want dirt to move up one block when it's right-clicked. Ignoring why
 }
 ```
 
-As you can see on the `pos_y` field on the second `changeblock` behavior, the provided value is `block_y+1`. The variable `block_y` is given by the `playerinteractblock` event, and indicates the y position of the block that was interacted with.
+As you can see on the `pos_y` field on the second `changeblock` behavior, the provided value is `block_y+1`. The variable `block_y` is given by the `playerinteractblock` event, and indicates the y position of the block that was interacted with, so increasing it by one in this case places a block of dirt one y unit above the original position.
