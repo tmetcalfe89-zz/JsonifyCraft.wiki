@@ -1,4 +1,4 @@
-A `helditemdamage` condition checks that a player is holding an item with the specified damage. This helps with things [[helditem Condition]] can't do.
+A `helditemdamage` condition checks that a player is holding an item with the specified damage. This helps with things [[helditem Condition]] can't do in regards to damage checking.
 
 ## Syntax
 
