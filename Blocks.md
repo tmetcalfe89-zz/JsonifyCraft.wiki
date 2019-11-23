@@ -90,7 +90,7 @@ All fields are required unless noted.
     * _Optional_ - Defaults to no soils required.
     * The blocks that must be below this block in order for it to stay in the world.
     * If one of these blocks is not below this block, it will break and drop its drops.
-    * As a vanilla example, wheat breaks and drops seeds/wheat if there is not a soil/dirt block below it.
+    * As a vanilla example, wheat breaks and drops seeds/wheat if there is not a farmland/dirt block below it.
 
 ## Flags
 
