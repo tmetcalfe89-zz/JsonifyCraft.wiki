@@ -4,7 +4,7 @@ A `dropitem` behavior drops an item at the specified location.
 
 ```
 {
-  "type": "changeblock",
+  "type": "dropitem",
   "pos_x": String,
   "pos_y": String,
   "pos_z": String,
@@ -13,8 +13,8 @@ A `dropitem` behavior drops an item at the specified location.
 }
 ```
 
-* type: `changeblock`
-    * Type must be set to "changeblock" for the entry to describe a changeblock behavior.
+* type: `dropitem`
+    * Type must be set to "dropitem" for the entry to describe a dropitem behavior.
 * pos_x: String
     * _Optional_ - Defaults to the event block x.
     * The x position to drop the item at.
