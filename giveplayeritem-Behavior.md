@@ -17,4 +17,4 @@ A `giveplayeritem` behavior gives the specified item to the triggering player.
     * For more information on block/item notation, see [[Game Object ID]].
 * count: int
     * _Optional_ - Defaults to `1`.
-    * The number of items to drop.
+    * The number of items to give.
