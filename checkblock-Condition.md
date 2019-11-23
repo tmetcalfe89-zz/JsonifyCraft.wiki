@@ -8,8 +8,7 @@ A `checkblock` condition checks that a block at a target position can grow. It d
   "pos_x": String,
   "pos_y": String,
   "pos_z": String,
-  "block": String,
-  "includeLiquids": boolean
+  "block": String
 }
 ```
 
