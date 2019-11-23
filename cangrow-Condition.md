@@ -5,23 +5,23 @@ A `cangrow` condition checks that a block at a target position can grow. It does
 ```
 {
   "type": "cangrow",
-  "pos_x": Equation,
-  "pos_y": Equation,
-  "pos_z": Equation
+  "pos_x": String,
+  "pos_y": String,
+  "pos_z": String
 }
 ```
 
 * type: `and`
     * Type must be set to "cangrow" for the entry to describe a cangrow condition.
-* pos_x: Equation
-    * _Optional_ - Defaults to the event x.
+* pos_x: String
+    * _Optional_ - Defaults to the event block x.
     * The x position of the target block.
     * For more information on equations, check out [[Equations]].
-* pos_y: Equation
-    * _Optional_ - Defaults to the event y.
+* pos_y: String
+    * _Optional_ - Defaults to the event block y.
     * The y position of the target block.
     * For more information on equations, check out [[Equations]].
-* pos_z: Equation
-    * _Optional_ - Defaults to the event z.
+* pos_z: String
+    * _Optional_ - Defaults to the event block z.
     * The z position of the target block.
     * For more information on equations, check out [[Equations]].
