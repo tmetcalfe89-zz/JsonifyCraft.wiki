@@ -2,6 +2,8 @@ A `growmarbletree` behavior generates a marble tree with the specified position 
 
 ## Syntax
 
+All fields are required unless noted.
+
 ```
 {
   "type": "growmarbletree",
