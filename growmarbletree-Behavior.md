@@ -17,8 +17,8 @@ All fields are required unless noted.
 }
 ```
 
-* type: `growblock`
-    * Type must be set to "growblock" for the entry to describe a growblock behavior.
+* type: `growmarbletree`
+    * Type must be set to "growmarbletree" for the entry to describe a growmarbletree behavior.
 * pos_x: String
     * _Optional_ - Defaults to the event block x.
     * The x position to place the block at.
