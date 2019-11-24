@@ -12,7 +12,6 @@ The following are available behavior types. Click to see their respective page.
 * [[emitparticles Behavior]]
 * [[giveplayeritem Behavior]]
 * [[growblock Behavior]]
-* [[growmarbletree Behavior]]
 * [[growtree Behavior]]
 * [[playsound Behavior]]
 * [[repairhelditem Behavior]]
