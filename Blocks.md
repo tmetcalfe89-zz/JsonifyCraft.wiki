@@ -69,7 +69,7 @@ All fields are required unless noted.
     * The amount of light this block gives, from 0 to 15.
 * lightOpacity: float
     * _Optional_ - Defaults to `0`.
-    * The amount of light this block allows to pass through it.
+    * How much light is subtracted for going through this block.
 * boundingBox: String
     * _Optional_ - Defaults to a full cube.
     * The bounding box of the block, written as `x1,y1,z1,x2,y2,z2`.
