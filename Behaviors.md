@@ -5,6 +5,7 @@ Behaviors allow reactions to behave in some way given an event context.
 The following are available behavior types. Click to see their respective page.
 
 * [[changeblock Behavior]]
+* [[changerandomblock Behavior]]
 * [[consumehelditem Behavior]]
 * [[damagehelditem Behavior]]
 * [[debug Behavior]]
