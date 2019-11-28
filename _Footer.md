@@ -1,0 +1,1 @@
+Is something not working properly? [[Make a new issue over here|https://github.com/tmetcalfe89/JsonifyCraft/issues]].
