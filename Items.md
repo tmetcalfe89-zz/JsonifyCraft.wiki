@@ -13,8 +13,8 @@ All fields are required unless noted.
 ```
 {
   "type": "item",
-  "flags": String[],
   "name": String,
+  "flags": String[],
   "creativeTab": enum,
   "events": Reactor[],
   "durability": int,
@@ -24,13 +24,13 @@ All fields are required unless noted.
 
 * type: "item"
     * Type must be set to "item" for the entry to describe an item.
+* name: String
+    * This will be the registry name of the item.
+    * It will automatically be registered with the prefix `jsonifycraft:`.
 * flags: String
     * _Optional_ - Defaults to no flags.
     * A list of characteristics for this block.
     * For valid values, see the Flags section below.
-* name: String
-    * This will be the registry name of the item.
-    * It will automatically be registered with the prefix `jsonifycraft:`.
 * creativeTab: enum
     * _Optional_ - Defaults to `MISC`.
     * The creative tab this item will be registered to.
