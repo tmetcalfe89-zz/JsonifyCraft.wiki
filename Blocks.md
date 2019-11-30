@@ -13,8 +13,8 @@ All fields are required unless noted.
 ```
 {
   "type": "block",
-  "flags": String[],
   "name": String,
+  "flags": String[],
   "creativeTab": enum,
   "events": Reactor[],
   "material": enum,
@@ -33,13 +33,13 @@ All fields are required unless noted.
 
 * type: "block"
     * Type must be set to "block" for the entry to describe a block.
+* name: String
+    * This will be the registry name of the block.
+    * It will automatically be registered with the prefix `jsonifycraft:`.
 * flags: String
     * _Optional_ - Defaults to no flags.
     * A list of characteristics for this block.
     * For valid values, see the Flags section below.
-* name: String
-    * This will be the registry name of the block.
-    * It will automatically be registered with the prefix `jsonifycraft:`.
 * creativeTab: enum
     * _Optional_ - Defaults to `MISC`.
     * The creative tab this item will be registered to.
