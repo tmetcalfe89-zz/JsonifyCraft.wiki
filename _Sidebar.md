@@ -13,3 +13,4 @@ Enums
 * [[Sound Categories]]
 * [[Sound Types]]
 * [[Sounds]]
+* [[Colorizers]]
