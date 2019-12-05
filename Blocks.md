@@ -128,3 +128,11 @@ All fields are required unless noted.
 * unbreakable
 
    This flag prevents this block from being broken after it is placed, similarly to vanilla bedrock.
+
+* leaves
+
+   This flag indicates this block is a leaf, and should have all properties of a leaf. When raining, water drop particles will spawn underneath it. When the block isn't supported by adequately by a log or other leaf, it will break.
+
+* sustainleaves
+
+  This flag indicates this block should be considered a log for the purpose of calculating whether or not a nearby leaf is supported.
