@@ -27,7 +27,8 @@ All fields are required unless noted.
   "harvester": String,
   "soundType": enum,
   "drop": String,
-  "soils": String[]
+  "soils": String[],
+  "colorizers": String[]
 }
 ```
 
@@ -90,7 +91,13 @@ All fields are required unless noted.
     * _Optional_ - Defaults to no soils required.
     * The blocks that must be below this block in order for it to stay in the world.
     * If one of these blocks is not below this block, it will break and drop its drops.
+    * If the player attempts to place the block on top of something that isn't this block, it won't place.
     * As a vanilla example, wheat breaks and drops seeds/wheat if there is not a farmland/dirt block below it.
+* colorizers: String[]
+    * _Optional_ - Defaults to no colorizer.
+    * The colorizer to use for each layer.
+    * A block must use a model with a tintindex on its faces in order to utilize a colorizer.
+    * Valid values are either one of the [[Vanilla Colorizers]] or a color given in hex format (#000000 - #FFFFFF).
 
 ## Flags
 
