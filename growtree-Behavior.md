@@ -10,11 +10,13 @@ All fields are required unless noted.
   "pos_x": String,
   "pos_y": String,
   "pos_z": String,
+  "treeType": enum,
   "log": String,
   "leaf": String,
   "minHeight": int,
   "maxHeight": int,
-  "vines": boolean
+  "vines": boolean,
+  "growFromSapling": boolean
 }
 ```
 
@@ -32,6 +34,9 @@ All fields are required unless noted.
     * _Optional_ - Defaults to the event block z.
     * The z position to place the block at.
     * For more information on equations, check out [[Equations]].
+* treeType: String
+    * The style of tree to generate.
+    * For valid vanilla values, see [[Tree Types]].
 * log: String
     * The log that will be generated for this tree.
     * For more information, see [[Game Object ID]].
@@ -47,9 +52,6 @@ All fields are required unless noted.
 * vines: boolean
     * _Optional_ - Defaults to false.
     * Whether or not to generate vines on the tree.
-* treeType: String
-    * The style of tree to generate.
-    * For valid vanilla values, see [[Tree Types]].
 * growFromSapling: boolean
     * _Optional_ - Defaults to true.
     * Whether or not this generation is happening because a block is growing into a tree.
