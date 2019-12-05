@@ -12,7 +12,8 @@ All fields are required unless noted.
   "pos_z": String,
   "log": String,
   "leaf": String,
-  "height": int,
+  "minHeight": int,
+  "maxHeight": int,
   "vines": boolean
 }
 ```
@@ -32,16 +33,25 @@ All fields are required unless noted.
     * The z position to place the block at.
     * For more information on equations, check out [[Equations]].
 * log: String
-    * _Optional_ - Defaults to `minecraft:log:0`.
     * The log that will be generated for this tree.
     * For more information, see [[Game Object ID]].
 * leaf: String
-    * _Optional_ - Defaults to `minecraft:leaves:0`.
     * The leaves that will be generated for this tree.
     * For more information, see [[Game Object ID]].
-* height: int
+* minHeight: int
     * _Optional_ - Defaults to `5`.
     * The minimum height of the tree.
+* maxHeight: int
+    * _Optional_ - Defaults to `8`.
+    * The maximum height of the tree. Theoretically.
 * vines: boolean
     * _Optional_ - Defaults to false.
     * Whether or not to generate vines on the tree.
+* treeType: String
+    * The style of tree to generate.
+    * For valid vanilla values, see [[Tree Types]].
+* growFromSapling: boolean
+    * _Optional_ - Defaults to true.
+    * Whether or not this generation is happening because a block is growing into a tree.
+    * If false, generates the tree one block higher than the target.
+    * If true, puts the block back if generation failed.
