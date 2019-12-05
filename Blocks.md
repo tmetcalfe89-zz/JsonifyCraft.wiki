@@ -97,7 +97,7 @@ All fields are required unless noted.
     * _Optional_ - Defaults to no colorizer.
     * The colorizer to use for each layer.
     * A block must use a model with a tintindex on its faces in order to utilize a colorizer.
-    * Valid values are either one of the [[Vanilla Colorizers]] or a color given in hex format (#000000 - #FFFFFF).
+    * Valid values are either one of the [[Colorizers]] or a color given in hex format (#000000 - #FFFFFF).
 
 ## Flags
 
