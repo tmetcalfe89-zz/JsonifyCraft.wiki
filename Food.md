@@ -43,4 +43,4 @@ All fields are required unless noted.
     * For more information, see [[Effects]].
 * effectChance: float
     * _Optional_ - Defaults to `1`.
-    * The chance for the 
+    * The chance for the effect to be applied when eaten.
