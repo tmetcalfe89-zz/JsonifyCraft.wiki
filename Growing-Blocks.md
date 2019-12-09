@@ -4,7 +4,7 @@ All fields are required unless noted.
 
 ```
 {
-  "type": "block",
+  "type": "growingblock",
   "flags": String[],
   "name": String,
   "creativeTab": enum,
@@ -24,7 +24,7 @@ All fields are required unless noted.
 }
 ```
 
-* type: "block"
+* type: "growingblock"
     * Type must be set to "block" for the entry to describe a block.
 * flags: String
     * _Optional_ - Defaults to no flags.
@@ -119,6 +119,18 @@ All fields are required unless noted.
 
    This flag prevents this block from being broken after it is placed, similarly to vanilla bedrock.
 
-* bonemeal
+* leaves
+
+   This flag indicates this block is a leaf, and should have all properties of a leaf. When raining, water drop particles will spawn underneath it. When the block isn't supported by adequately by a log or other leaf, it will break.
+
+* sustainleaves
+
+  This flag indicates this block should be considered a log for the purpose of calculating whether or not a nearby leaf is supported.
+
+* playerplaced
+
+  This flag indicates this block is a player placed leaf, that will have all properties of a leaf, but won't break when it's unsupported.
+
+* bonemealable
 
    This flag enables the ability for bonemeal to grow this block.

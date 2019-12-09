@@ -5,6 +5,7 @@ Blocks are objects that are placed in the world.
 These subtypes have their own specific syntax. Click over to their page for that information.
 
 * [[Growing Blocks]]
+* [[Rotating Blocks]]
 
 ## Syntax
 
@@ -28,7 +29,8 @@ All fields are required unless noted.
   "soundType": enum,
   "drop": String,
   "soils": String[],
-  "colorizers": String[]
+  "colorizers": String[],
+  "silkTouch": String
 }
 ```
 
@@ -98,6 +100,10 @@ All fields are required unless noted.
     * The colorizer to use for each layer.
     * A block must use a model with a tintindex on its faces in order to utilize a colorizer.
     * Valid values are either one of the [[Colorizers]] or a color given in hex format (#000000 - #FFFFFF).
+* silkTouch: String
+    * _Optional_ - Defaults to dropping its associated block item.
+    * The item dropped when this block is broken with a tool that has the silk touch enchant.
+    * For more information on block/item notation, see [[Game Object ID]].
 
 ## Flags
 
@@ -136,3 +142,7 @@ All fields are required unless noted.
 * sustainleaves
 
   This flag indicates this block should be considered a log for the purpose of calculating whether or not a nearby leaf is supported.
+
+* playerplaced
+
+  This flag indicates this block is a player placed leaf, that will have all properties of a leaf, but won't break when it's unsupported.
